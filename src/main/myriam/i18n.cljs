@@ -31,7 +31,7 @@
                       :github       "GitHub"}}
 
     :projects {:title          "Projects"
-               :subtitle       "Interdisciplinary collaborations across science, policy & digital media"
+               :subtitle       "Interdisciplinary collaborations across science, policy and society"
                :timeline-label "Project timeline, 2017 to 2026"
                :prev-label     "Previous project"
                :next-label     "Next project"
@@ -101,7 +101,7 @@
                       :github       "GitHub"}}
 
     :projects {:title          "Projets"
-               :subtitle       "Collaborations interdisciplinaires entre science, politique et médias numériques"
+               :subtitle       "Collaborations interdisciplinaires entre science, politique et société"
                :timeline-label "Chronologie des projets, 2017 à 2026"
                :prev-label     "Projet précédent"
                :next-label     "Projet suivant"
@@ -171,7 +171,7 @@
                       :github       "GitHub"}}
 
     :projects {:title          "Projekte"
-               :subtitle       "Interdisziplinäre Zusammenarbeit an der Schnittstelle von Wissenschaft, Politik & digitalen Medien"
+               :subtitle       "Interdisziplinäre Zusammenarbeit an der Schnittstelle von Wissenschaft, Politik und Gesellschaft"
                :timeline-label "Projektzeitstrahl, 2017 bis 2026"
                :prev-label     "Vorheriges Projekt"
                :next-label     "Nächstes Projekt"

@@ -2193,7 +2193,7 @@ body::before {
 .hero-title {
   font-family: "Lora", Georgia, serif;
   font-weight: 600;
-  font-size: clamp(2.8rem, 5.8vw, 4.35rem);
+  font-size: clamp(1.6rem, 5.2vw, 3.8rem);
   letter-spacing: -0.025em;
   color: #183628;
   line-height: 1.06;
@@ -2371,7 +2371,13 @@ body::before {
   }
 
   .hero-content {
-    padding: 2rem 1.45rem;
+    padding: 2rem 1.15rem;
     border-radius: 24px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.28rem, 6.2vw, 2.2rem);
+    letter-spacing: -0.028em;
+    white-space: nowrap;
   }
 }
