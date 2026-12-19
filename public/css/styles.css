@@ -2381,3 +2381,202 @@ body::before {
     white-space: nowrap;
   }
 }
+
+/* ==========================================================================
+   Project Hero Image (Full-Bleed, Integrated into Card Background)
+   ========================================================================== */
+.timeline-stage {
+  overflow: hidden;
+}
+
+.project-hero-figure {
+  position: relative;
+  margin: -1.7rem -2.2rem 0.25rem;
+  width: calc(100% + 4.4rem);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #fafcf8;
+}
+
+.project-hero-figure::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 22%;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(250, 252, 248, 0) 0%, #fafcf8 100%);
+}
+
+.project-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 680px) {
+  .project-hero-figure {
+    margin: -1.55rem -1.35rem 0.15rem;
+    width: calc(100% + 2.7rem);
+  }
+}
+
+/* ==========================================================================
+   Project Outputs (Linked Publications)
+   ========================================================================== */
+.project-outputs {
+  margin-top: 1.55rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d5e1d0;
+}
+
+.project-outputs-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+}
+
+.project-outputs-label {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #24573e;
+}
+
+.project-outputs-count {
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: #e3ece0;
+  color: #24573e;
+  border-radius: 999px;
+  padding: 0.1rem 0.52rem;
+}
+
+.project-outputs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.project-output-item {
+  width: 100%;
+  appearance: none;
+  text-align: left;
+  background: #f2f6ef;
+  border: 1px solid #d2dfd0;
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+  font-family: inherit;
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.project-output-item:hover {
+  background: #fafcf8;
+  border-color: #b54d32;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -14px rgba(181, 77, 50, 0.42);
+}
+
+.project-output-item:focus-visible {
+  outline: 2px solid #b54d32;
+  outline-offset: 2px;
+}
+
+.project-output-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 112px;
+  flex-shrink: 0;
+}
+
+.project-output-year {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #b54d32;
+}
+
+.project-output-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.project-output-title {
+  font-family: "Lora", Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #183628;
+  line-height: 1.35;
+}
+
+.project-output-venue {
+  font-size: 0.82rem;
+  color: #5a7265;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.project-output-arrow {
+  color: #b54d32;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: transform 160ms ease;
+}
+
+.project-output-item:hover .project-output-arrow {
+  transform: translateX(3px);
+}
+
+/* ==========================================================================
+   Active / Linked Publication Highlight & Scroll Offset
+   ========================================================================== */
+.pub-item {
+  scroll-margin-top: 6rem;
+  transition: border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.pub-item.active-pub {
+  border-color: #b54d32;
+  background: #fffdfb;
+  box-shadow: 0 0 0 3px rgba(181, 77, 50, 0.14),
+              0 16px 36px -20px rgba(24, 43, 33, 0.26);
+}
+
+@media (max-width: 720px) {
+  .project-output-item {
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+
+  .project-output-meta {
+    flex-direction: row;
+    align-items: center;
+    min-width: 0;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .project-output-venue {
+    white-space: normal;
+  }
+}
+

@@ -1,0 +1,8 @@
+{:tasks
+ {clj-format
+  {:doc "Format all ClojureScript source files with cljfmt"
+   :task (shell "cljfmt" "fix" "src")}
+
+  check-format
+  {:doc "Verify ClojureScript source files are formatted"
+   :task (shell "cljfmt" "check" "src")}}}

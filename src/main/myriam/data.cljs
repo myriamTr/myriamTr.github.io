@@ -29,7 +29,10 @@
     :host "United Nations Independent Group of Scientists"
     :description "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
     :url "https://sdgs.un.org/gsdr/gsdr2019"
-    :link-label "UN GSDR 2019"}
+    :link-label "UN GSDR 2019"
+    :image {:src "images/projects/gsdr-synthesis.jpg"
+            :alt "Open report book with botanical ribbons and balance scales symbolizing policy trade-offs"}
+    :outputs ["phamtruffert2020interactions" "meletiou2019eurenewable"]}
    {:id "sdsn-switzerland"
     :short-label "SDSN CH"
     :title "SDSN Switzerland"
@@ -41,7 +44,10 @@
     :host "Sustainable Development Solutions Network"
     :description "The Sustainable Development Solutions Network (SDSN) connects science, business, civil society, and public administration to advance the 2030 Agenda in Switzerland."
     :url "https://www.sdsn.ch/"
-    :link-label "sdsn.ch"}
+    :link-label "sdsn.ch"
+    :image {:src "images/projects/sdsn-dialogue.jpg"
+            :alt "Roundtable dialogue representing collaboration across science, policy, business, and civil society"}
+    :outputs ["obrecht2021biodiversity"]}
    {:id "cde-mandates"
     :short-label "CDE Mandates"
     :title "Project acquisition work and research mandates at CDE"
@@ -53,7 +59,13 @@
     :host "Centre for Development and Environment (CDE), University of Bern"
     :description "Collaboration and research mandates on SDG interactions and their evaluation with diverse partners"
     :url "https://www.cde.unibe.ch/"
-    :link-label "CDE University of Bern"}
+    :link-label "CDE University of Bern"
+    :image {:src "images/projects/cde-forest.jpg"
+            :alt "Forest ecosystem cross-section illustration showing trees, soil, river, and interconnected nodes"}
+    :outputs ["breu2020switzerland"
+              "phamtruffert2023forest"
+              "ehrensperger2024r4d"
+              "martin2024interactive"]}
    {:id "sustainability-discourses"
     :short-label "sustainability.discourses"
     :title "sustainability.discourses"
@@ -65,7 +77,13 @@
     :host "Digital Society Initiative (DSI), University of Zurich"
     :description "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
     :url "https://sustainability.discourses.ch/"
-    :link-label "sustainability.discourses.ch"}])
+    :link-label "sustainability.discourses.ch"
+    :image {:src "images/projects/discourses-mobility.jpg"
+            :alt "Green European street with tram, cyclists, and pedestrians symbolizing low-carbon urban mobility"}
+    :outputs ["phamtruffert2026core"
+              "angst2026narratives"
+              "phamtruffert2025ditching"
+              "phamtruffert2026dissertation"]}])
 
 (def experience
   [{:role "PhD Candidate; Research Scientist"
