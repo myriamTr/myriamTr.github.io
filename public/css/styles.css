@@ -30,7 +30,7 @@
                  0 4px 12px -4px rgba(24, 43, 33, 0.08);
 
   /* Typography */
-  --font-serif: "Fraunces", Georgia, serif;
+  --font-serif: "Lora", Georgia, serif;
   --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
@@ -2191,7 +2191,7 @@ body::before {
 }
 
 .hero-title {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: 600;
   font-size: clamp(2.8rem, 5.8vw, 4.35rem);
   letter-spacing: -0.025em;
@@ -2200,7 +2200,7 @@ body::before {
 }
 
 .hero-subtitle {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-style: italic;
   font-weight: 400;
   color: #b54d32;
@@ -2229,7 +2229,7 @@ body::before {
 }
 
 .section-title {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: 600;
   color: #183628;
   letter-spacing: -0.02em;
@@ -2271,7 +2271,7 @@ body::before {
 
 .timeline-stage-title,
 .post-title {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   color: #183628;
 }
 
@@ -2291,7 +2291,7 @@ body::before {
 }
 
 .pub-group-heading {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 1.45rem;
   color: #183628;
   border-bottom: 2px solid #c5d6bf;
@@ -2308,7 +2308,7 @@ body::before {
 }
 
 .pub-title {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   color: #183628;
   font-weight: 600;
 }
