@@ -310,8 +310,23 @@
     :title "Achieving the SDGs with Biodiversity"
     :venue "Swiss Academies Factsheets (Vol. 16, Number 1). Swiss Academies of Arts and Sciences"
     :doi "10.5281/zenodo.4457298"
-    :url "https://doi.org/10.5281/zenodo.4457298"
-    :topics ["SDG Interactions" "Biodiversity & Land Use"]}
+    :url (str "https://scnat.ch/en/uuid/i/"
+              "d67fa591-6ef6-5e16-a770-f2347cb250f7-"
+              "Achieving_the_SDGs_with_Biodiversity")
+    :topics ["SDG Interactions" "Biodiversity & Land Use"]
+    :related-resources
+    [{:type :fr
+      :label "Atteindre les ODD avec la biodiversité"
+      :detail "SCNAT Factsheet · Version française"
+      :url (str "https://scnat.ch/fr/uuid/i/"
+                "d67fa591-6ef6-5e16-a770-f2347cb250f7-"
+                "Atteindre_les_ODD_avec_la_biodiversit%C3%A9")}
+     {:type :de
+      :label "Mit Biodiversität die SDGs erreichen"
+      :detail "SCNAT Factsheet · Deutsche Version"
+      :url (str "https://scnat.ch/de/uuid/i/"
+                "d67fa591-6ef6-5e16-a770-f2347cb250f7-"
+                "Mit_Biodiversit%C3%A4t_die_SDGs_erreichen")}]}
 
    {:id "meletiou2019eurenewable"
     :category :other

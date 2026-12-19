@@ -37,6 +37,8 @@
     :replication "Replication"
     :datablog "Datablog"
     :visual-synthesis "Visual Synthesis"
+    :fr "Français"
+    :de "Deutsch"
     "Resource"))
 
 (defn- related-resource-item [{res-type :type :keys [label detail url]}]
