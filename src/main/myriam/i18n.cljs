@@ -30,8 +30,18 @@
                       :scholar      "Google Scholar"
                       :github       "GitHub"}}
 
-    :projects {:title    "Projects"
-               :subtitle "Interdisciplinary collaborations across science, policy & digital media"
+    :projects {:title          "Projects"
+               :subtitle       "Interdisciplinary collaborations across science, policy & digital media"
+               :timeline-label "Project timeline, 2017 to 2026"
+               :prev-label     "Previous project"
+               :next-label     "Next project"
+               :duration-fmt   (fn [total-mos]
+                                 (let [y (quot total-mos 12)
+                                       m (rem total-mos 12)]
+                                   (cond
+                                     (and (pos? y) (pos? m)) (str y (if (= y 1) " year, " " years, ") m (if (= m 1) " month" " months"))
+                                     (pos? y)                (str y (if (= y 1) " year" " years"))
+                                     :else                   (str m (if (= m 1) " month" " months")))))
                :items {"sustainability-discourses"
                        {:title       "sustainability.discourses"
                         :host        "Digital Society Initiative (DSI), University of Zurich"
@@ -90,8 +100,18 @@
                       :scholar      "Google Scholar"
                       :github       "GitHub"}}
 
-    :projects {:title    "Projets"
-               :subtitle "Collaborations interdisciplinaires entre science, politique et médias numériques"
+    :projects {:title          "Projets"
+               :subtitle       "Collaborations interdisciplinaires entre science, politique et médias numériques"
+               :timeline-label "Chronologie des projets, 2017 à 2026"
+               :prev-label     "Projet précédent"
+               :next-label     "Projet suivant"
+               :duration-fmt   (fn [total-mos]
+                                 (let [y (quot total-mos 12)
+                                       m (rem total-mos 12)]
+                                   (cond
+                                     (and (pos? y) (pos? m)) (str y (if (= y 1) " an, " " ans, ") m " mois")
+                                     (pos? y)                (str y (if (= y 1) " an" " ans"))
+                                     :else                   (str m " mois"))))
                :items {"sustainability-discourses"
                        {:title       "sustainability.discourses"
                         :host        "Digital Society Initiative (DSI), Université de Zurich"
@@ -150,8 +170,18 @@
                       :scholar      "Google Scholar"
                       :github       "GitHub"}}
 
-    :projects {:title    "Projekte"
-               :subtitle "Interdisziplinäre Zusammenarbeit an der Schnittstelle von Wissenschaft, Politik & digitalen Medien"
+    :projects {:title          "Projekte"
+               :subtitle       "Interdisziplinäre Zusammenarbeit an der Schnittstelle von Wissenschaft, Politik & digitalen Medien"
+               :timeline-label "Projektzeitstrahl, 2017 bis 2026"
+               :prev-label     "Vorheriges Projekt"
+               :next-label     "Nächstes Projekt"
+               :duration-fmt   (fn [total-mos]
+                                 (let [y (quot total-mos 12)
+                                       m (rem total-mos 12)]
+                                   (cond
+                                     (and (pos? y) (pos? m)) (str y (if (= y 1) " Jahr, " " Jahre, ") m (if (= m 1) " Monat" " Monate"))
+                                     (pos? y)                (str y (if (= y 1) " Jahr" " Jahre"))
+                                     :else                   (str m (if (= m 1) " Monat" " Monate")))))
                :items {"sustainability-discourses"
                        {:title       "sustainability.discourses"
                         :host        "Digital Society Initiative (DSI), Universität Zürich"

@@ -18,34 +18,54 @@
                      "Science–Policy Interface"]})
 
 (def projects
-  [{:id "sustainability-discourses"
-    :title "sustainability.discourses"
-    :period "2021–2026"
-    :host "Digital Society Initiative (DSI), University of Zurich"
-    :description "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
-    :url "https://sustainability.discourses.ch/"
-    :link-label "sustainability.discourses.ch"}
-   {:id "cde-mandates"
-    :title "Project acquisition work and research mandates at CDE"
-    :period "2020–2023"
-    :host "Centre for Development and Environment (CDE), University of Bern"
-    :description "Collaboration and research mandates on SDG interactions and their evaluation with diverse partners"
-    :url "https://www.cde.unibe.ch/"
-    :link-label "CDE University of Bern"}
+  [{:id "gsdr-2019"
+    :short-label "GSDR 2019"
+    :title "Global Sustainable Development Report (GSDR 2019)"
+    :period "12/2017 – 12/2019"
+    :start-year 2017
+    :start-month 12
+    :end-year 2019
+    :end-month 12
+    :host "United Nations Independent Group of Scientists"
+    :description "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
+    :url "https://sdgs.un.org/gsdr/gsdr2019"
+    :link-label "UN GSDR 2019"}
    {:id "sdsn-switzerland"
+    :short-label "SDSN CH"
     :title "SDSN Switzerland"
-    :period "2020–2021"
+    :period "01/2020 – 02/2021"
+    :start-year 2020
+    :start-month 1
+    :end-year 2021
+    :end-month 2
     :host "Sustainable Development Solutions Network"
     :description "The Sustainable Development Solutions Network (SDSN) connects science, business, civil society, and public administration to advance the 2030 Agenda in Switzerland."
     :url "https://www.sdsn.ch/"
     :link-label "sdsn.ch"}
-   {:id "gsdr-2019"
-    :title "Global Sustainable Development Report (GSDR 2019)"
-    :period "2017–2019"
-    :host "United Nations Independent Group of Scientists"
-    :description "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
-    :url "https://sdgs.un.org/gsdr/gsdr2019"
-    :link-label "UN GSDR 2019"}])
+   {:id "cde-mandates"
+    :short-label "CDE Mandates"
+    :title "Project acquisition work and research mandates at CDE"
+    :period "01/2020 – 03/2023"
+    :start-year 2020
+    :start-month 1
+    :end-year 2023
+    :end-month 3
+    :host "Centre for Development and Environment (CDE), University of Bern"
+    :description "Collaboration and research mandates on SDG interactions and their evaluation with diverse partners"
+    :url "https://www.cde.unibe.ch/"
+    :link-label "CDE University of Bern"}
+   {:id "sustainability-discourses"
+    :short-label "sustainability.discourses"
+    :title "sustainability.discourses"
+    :period "09/2021 – 06/2026"
+    :start-year 2021
+    :start-month 9
+    :end-year 2026
+    :end-month 6
+    :host "Digital Society Initiative (DSI), University of Zurich"
+    :description "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
+    :url "https://sustainability.discourses.ch/"
+    :link-label "sustainability.discourses.ch"}])
 
 (def experience
   [{:role "PhD Candidate; Research Scientist"

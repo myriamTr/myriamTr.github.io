@@ -169,10 +169,25 @@
           :aria-label (str (:github cnt-t) " " github-handle)}
          [icon-github]]]]]]))
 
+(defn icon-chevron-left []
+  [:svg {:width "16" :height "16" :viewBox "0 0 24 24" :fill "none" :stroke "currentColor" :stroke-width "2" :stroke-linecap "round" :stroke-linejoin "round" :aria-hidden "true"}
+   [:path {:d "m15 18-6-6 6-6"}]])
+
+(defn icon-chevron-right []
+  [:svg {:width "16" :height "16" :viewBox "0 0 24 24" :fill "none" :stroke "currentColor" :stroke-width "2" :stroke-linecap "round" :stroke-linejoin "round" :aria-hidden "true"}
+   [:path {:d "m9 18 6-6-6-6"}]])
+
+(defn- format-step-num [idx]
+  (str (when (< idx 9) "0") (inc idx)))
+
 (defn projects-tab []
-  (let [t      @(rf/subscribe [::subs/t])
-        proj-t (:projects t)
-        items  (:items proj-t)]
+  (let [t        @(rf/subscribe [::subs/t])
+        proj-t   (:projects t)
+        projects @(rf/subscribe [::subs/timeline-projects])
+        active   @(rf/subscribe [::subs/active-project])
+        act-id   (:id active)
+        act-idx  (or (some #(when (= (:id (nth projects %)) act-id) %) (range (count projects))) 0)
+        years    (range 2017 2027)]
     [:div.tab-panel {:id "panel-projects" :role "tabpanel" :aria-labelledby "tab-projects"}
      [:section.section-block {:id "projects"}
       [:div.container
@@ -180,22 +195,100 @@
         [:div.section-title-group
          [:h2.section-title (:title proj-t)]]
         [:p.section-subtitle (:subtitle proj-t)]]
-       [:div.projects-grid
-        (for [{:keys [id title period host description url link-label]} data/projects
-              :let [loc (get items id)]]
-          ^{:key id}
-          [:article.project-card {:id (str "project-" id)}
-           [:div
-            [:div.project-top
-             [:h3.project-title (or (:title loc) title)]
-             [:span.project-period period]]
-            [:p.project-host (or (:host loc) host)]
-            [:p.project-desc (or (:description loc) description)]]
-           (when url
-             [:a.project-link
-              {:href url :target "_blank" :rel "noopener noreferrer" :id (str "project-link-" id)}
-              [:span (or (:link-label loc) link-label)]
-              [icon-external]])])]]]]))
+
+       [:div.timeline-shell
+        {:tabIndex 0
+         :aria-label (:timeline-label proj-t)
+         :on-key-down (fn [e]
+                        (case (.-key e)
+                          "ArrowLeft"  (do (.preventDefault e) (rf/dispatch [::events/step-project -1]))
+                          "ArrowRight" (do (.preventDefault e) (rf/dispatch [::events/step-project 1]))
+                          nil))}
+
+        ;; Interactive Chronological Ruler & Span Tracks
+        [:div.timeline-rail-card
+         [:div.timeline-rail-inner
+          ;; Year ruler header
+          [:div.timeline-ruler {:aria-hidden "true"}
+           (for [yr years]
+             ^{:key yr}
+             [:div.timeline-tick
+              [:span.timeline-tick-label yr]])]
+
+          ;; Proportional project bars
+          [:div.timeline-tracks {:role "tablist" :aria-label (:timeline-label proj-t)}
+           ;; Subtle vertical year guide lines behind tracks
+           [:div.timeline-gridlines {:aria-hidden "true"}
+            (for [yr years]
+              ^{:key yr}
+              [:div.timeline-gridline])]
+
+           (for [{:keys [id short-label title period start-pct width-pct]} projects]
+             (let [active? (= id act-id)]
+               ^{:key id}
+               [:div.timeline-track-row
+                [:button
+                 {:id            (str "timeline-item-" id)
+                  :type          "button"
+                  :role          "tab"
+                  :aria-selected active?
+                  :class         (str "timeline-bar" (when active? " active"))
+                  :style         {:left  (str start-pct "%")
+                                  :width (str width-pct "%")}
+                  :title         (str title " (" period ")")
+                  :on-click      #(rf/dispatch [::events/set-active-project id])}
+                 [:span.timeline-bar-dot]
+                 [:span.timeline-bar-title (or short-label title)]]]))]]]
+
+        ;; Spotlight Stage (Apple-style active milestone card)
+        [:article.timeline-stage
+         {:id (str "project-stage-" act-id)
+          :key act-id}
+         [:div.timeline-stage-top
+          [:div.timeline-period-group
+           [:span.timeline-stage-period (:period active)]
+           (when (:duration active)
+             [:span.timeline-duration-pill (:duration active)])]
+          [:span.timeline-step-counter
+           (str (format-step-num act-idx) " / 0" (count projects))]]
+
+         [:div.timeline-stage-body
+          [:h3.timeline-stage-title (:title active)]
+          [:p.timeline-stage-host (:host active)]
+          [:p.timeline-stage-desc (:description active)]]
+
+         [:div.timeline-stage-footer
+          (when (:url active)
+            [:a.timeline-cta
+             {:href   (:url active)
+              :target "_blank"
+              :rel    "noopener noreferrer"
+              :id     (str "project-link-" act-id)}
+             [:span (:link-label active)]
+             [icon-external]])
+
+          [:div.timeline-controls
+           [:button.timeline-nav-btn
+            {:type       "button"
+             :id         "timeline-prev-btn"
+             :aria-label (:prev-label proj-t)
+             :on-click   #(rf/dispatch [::events/step-project -1])}
+            [icon-chevron-left]]
+           [:div.timeline-dots {:aria-label "Timeline steps"}
+            (for [{:keys [id title]} projects]
+              ^{:key id}
+              [:button
+               {:type         "button"
+                :class        (str "timeline-dot" (when (= id act-id) " active"))
+                :aria-label   title
+                :aria-pressed (= id act-id)
+                :on-click     #(rf/dispatch [::events/set-active-project id])}])]
+           [:button.timeline-nav-btn
+            {:type       "button"
+             :id         "timeline-next-btn"
+             :aria-label (:next-label proj-t)
+             :on-click   #(rf/dispatch [::events/step-project 1])}
+            [icon-chevron-right]]]]]]]]]))
 
 (defn publication-item [{:keys [id index year title authors venue volume number pages doi url category bib-type related-resources] :as pub}]
   (let [[badge-label badge-cls]

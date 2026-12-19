@@ -1,6 +1,7 @@
 (ns myriam.events
   (:require [re-frame.core :as rf]
-            [myriam.db :as db]))
+            [myriam.db :as db]
+            [myriam.data :as data]))
 
 ;; ============================================================================
 ;; Valid Keys
@@ -8,6 +9,7 @@
 
 (def valid-tabs #{:about :projects :publications :more})
 (def valid-langs #{:en :fr :de})
+(def project-ids (mapv :id data/projects))
 
 ;; ============================================================================
 ;; Custom Effect Handlers
@@ -61,3 +63,19 @@
    (let [next-lang (if (contains? valid-langs lang) lang :en)]
      {:db           (assoc db :lang next-lang)
       :dom/set-lang next-lang})))
+
+(rf/reg-event-db
+ ::set-active-project
+ (fn [db [_ project-id]]
+   (if (some #(= % project-id) project-ids)
+     (assoc db :active-project-id project-id)
+     db)))
+
+(rf/reg-event-db
+ ::step-project
+ (fn [db [_ delta]]
+   (let [n       (count project-ids)
+         cur-id  (:active-project-id db)
+         cur-idx (or (some #(when (= (nth project-ids %) cur-id) %) (range n)) 0)
+         nxt-idx (mod (+ cur-idx delta) n)]
+     (assoc db :active-project-id (nth project-ids nxt-idx)))))
