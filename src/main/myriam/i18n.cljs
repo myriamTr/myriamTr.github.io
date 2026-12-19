@@ -1,0 +1,192 @@
+(ns myriam.i18n)
+
+(def valid-langs [:en :fr :de])
+
+(def lang-options
+  [{:code :en :short "EN" :label "English"}
+   {:code :fr :short "FR" :label "Français"}
+   {:code :de :short "DE" :label "Deutsch"}])
+
+(def translations
+  {:en
+   {:nav {:tabs {:about        "About Me"
+                 :projects     "Projects"
+                 :publications "Publications"
+                 :more         "More"}
+          :lang-group-label "Language selection"
+          :primary-label    "Primary navigation"}
+
+    :about {:headline        "PhD in Geography and Sustainable Development"
+            :summary         "I’m an interdisciplinary research scientist with 9 years of experience driving sustainability-oriented research collaborations across academia, policy, international organisations, and civil society. Thriving in multilingual environments (FR/DE/EN), I combine strong analytical and digital communication skills with experience collaborating on interdisciplinary or multi-stakeholder projects, facilitating workshops, and translating complex scientific insights into policy impact."
+            :research-themes ["SDG Interactions & Policy Coherence"
+                              "Urban Transport & Modal Shift"
+                              "Sustainability Discourses & NLP"
+                              "Bayesian Statistical Modelling"
+                              "Science–Policy Interface"]
+            :themes-label    "Research areas"
+            :contact {:aria-section "Contact and academic profiles"
+                      :email        "Email"
+                      :orcid        "ORCID"
+                      :scholar      "Google Scholar"
+                      :github       "GitHub"}}
+
+    :projects {:title    "Projects"
+               :subtitle "Interdisciplinary collaborations across science, policy & digital media"
+               :items {"sustainability-discourses"
+                       {:title       "sustainability.discourses"
+                        :host        "Digital Society Initiative (DSI), University of Zurich"
+                        :description "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
+                        :link-label  "sustainability.discourses.ch"}
+                       "cde-mandates"
+                       {:title       "Project acquisition work and research mandates at CDE"
+                        :host        "Centre for Development and Environment (CDE), University of Bern"
+                        :description "Collaboration and research mandates on SDG interactions and their evaluation with diverse partners"
+                        :link-label  "CDE University of Bern"}
+                       "sdsn-switzerland"
+                       {:title       "SDSN Switzerland"
+                        :host        "Sustainable Development Solutions Network"
+                        :description "The Sustainable Development Solutions Network (SDSN) connects science, business, civil society, and public administration to advance the 2030 Agenda in Switzerland."
+                        :link-label  "sdsn.ch"}
+                       "gsdr-2019"
+                       {:title       "Global Sustainable Development Report (GSDR 2019)"
+                        :host        "United Nations Independent Group of Scientists"
+                        :description "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
+                        :link-label  "UN GSDR 2019"}}}
+
+    :publications {:title    "Publications"
+                   :subtitle (fn [n] (str n " works (2019–2026)"))
+                   :groups   {:peer-reviewed "Peer-Reviewed Research Articles"
+                              :other         "Dissertation and policy report (selection)"}}
+
+    :more {:title    "More"
+           :subtitle "Posts, interactive tools & ideas"
+           :posts {"transport-mobility-shiny-dashboard"
+                   {:kind    "Interactive Dashboard · Shiny App"
+                    :summary "An interactive R Shiny dashboard exploring survey results on public perceptions of Swiss urban transport systems, mobility behaviours, obstacles to modal shift, and the role of electrification and automation."
+                    :tags       ["Transport & Mobility" "R Shiny" "Survey Data"]
+                    :link-label "Open Shiny App"}}}
+
+    :footer {:colophon "Built with ClojureScript, re-frame & Shadow CLJS"}}
+
+   :fr
+   {:nav {:tabs {:about        "À propos"
+                 :projects     "Projets"
+                 :publications "Publications"
+                 :more         "Plus"}
+          :lang-group-label "Sélection de la langue"
+          :primary-label    "Navigation principale"}
+
+    :about {:headline        "Docteure en géographie et développement durable"
+            :summary         "Chercheuse interdisciplinaire avec 9 ans d’expérience dans la conduite de collaborations de recherche axées sur la durabilité entre le monde académique, la politique, les organisations internationales et la société civile. Évoluant avec aisance en environnement multilingue (FR/DE/EN), j’associe de solides compétences analytiques et en communication numérique à une expérience de collaboration dans des projets interdisciplinaires ou multi-acteurs, d’animation d’ateliers et de traduction de résultats scientifiques complexes en impact politique."
+            :research-themes ["Interactions entre ODD et cohérence politique"
+                              "Mobilité urbaine et report modal"
+                              "Discours de durabilité et TALN"
+                              "Modélisation statistique bayésienne"
+                              "Interface science–politique"]
+            :themes-label    "Axes de recherche"
+            :contact {:aria-section "Contact et profils académiques"
+                      :email        "E-mail"
+                      :orcid        "ORCID"
+                      :scholar      "Google Scholar"
+                      :github       "GitHub"}}
+
+    :projects {:title    "Projets"
+               :subtitle "Collaborations interdisciplinaires entre science, politique et médias numériques"
+               :items {"sustainability-discourses"
+                       {:title       "sustainability.discourses"
+                        :host        "Digital Society Initiative (DSI), Université de Zurich"
+                        :description "Projet à la DSI consacré à la recherche et au développement d’outils permettant de suivre les discours urbains sur la durabilité à partir de données médiatiques numériques."
+                        :link-label  "sustainability.discourses.ch"}
+                       "cde-mandates"
+                       {:title       "Acquisition de projets et mandats de recherche au CDE"
+                        :host        "Centre for Development and Environment (CDE), Université de Berne"
+                        :description "Collaborations et mandats de recherche sur les interactions entre les ODD et leur évaluation avec divers partenaires"
+                        :link-label  "CDE Université de Berne"}
+                       "sdsn-switzerland"
+                       {:title       "SDSN Switzerland"
+                        :host        "Sustainable Development Solutions Network"
+                        :description "Le réseau SDSN relie science, économie, société civile et administration publique afin de faire progresser l’Agenda 2030 en Suisse."
+                        :link-label  "sdsn.ch"}
+                       "gsdr-2019"
+                       {:title       "Rapport mondial sur le développement durable (GSDR 2019)"
+                        :host        "Groupe indépendant de scientifiques des Nations Unies"
+                        :description "Synthèse systématique de la littérature et analyse de réseaux sur les arbitrages et synergies entre les ODD alimentant le rapport quadriennal de l’ONU rédigé par un groupe indépendant de scientifiques."
+                        :link-label  "ONU GSDR 2019"}}}
+
+    :publications {:title    "Publications"
+                   :subtitle (fn [n] (str n " travaux (2019–2026)"))
+                   :groups   {:peer-reviewed "Articles scientifiques évalués par les pairs"
+                              :other         "Thèse et rapports politiques (sélection)"}}
+
+    :more {:title    "Plus"
+           :subtitle "Billets, outils interactifs et idées"
+           :posts {"transport-mobility-shiny-dashboard"
+                   {:kind    "Tableau de bord interactif · Shiny App"
+                    :summary "Un tableau de bord interactif R Shiny présentant les résultats d’une enquête sur les perceptions publiques des systèmes de transport urbain en Suisse, les comportements de mobilité, les obstacles au report modal ainsi que le rôle de l’électrification et de l’automatisation."
+                    :tags       ["Transport et mobilité" "R Shiny" "Données d’enquête"]
+                    :link-label "Ouvrir l’application Shiny"}}}
+
+    :footer {:colophon "Développé avec ClojureScript, re-frame et Shadow CLJS"}}
+
+   :de
+   {:nav {:tabs {:about        "Über mich"
+                 :projects     "Projekte"
+                 :publications "Publikationen"
+                 :more         "Mehr"}
+          :lang-group-label "Sprachauswahl"
+          :primary-label    "Hauptnavigation"}
+
+    :about {:headline        "Dr. in Geographie und nachhaltiger Entwicklung"
+            :summary         "Ich bin eine interdisziplinäre Wissenschaftlerin mit 9 Jahren Erfahrung in der Leitung nachhaltigkeitsorientierter Forschungskooperationen zwischen Wissenschaft, Politik, internationalen Organisationen und Zivilgesellschaft. In mehrsprachigen Umfeldern (FR/DE/EN) verbinde ich ausgeprägte analytische und digitale Kommunikationsfähigkeiten mit Erfahrung in der Zusammenarbeit an interdisziplinären oder Multi-Stakeholder-Projekten, der Moderation von Workshops und der Übersetzung komplexer wissenschaftlicher Erkenntnisse in politische Wirkung."
+            :research-themes ["SDG-Interaktionen & Politikkohärenz"
+                              "Städtische Mobilität & Verkehrsverlagerung"
+                              "Nachhaltigkeitsdiskurse & NLP"
+                              "Bayessche statistische Modellierung"
+                              "Schnittstelle Wissenschaft–Politik"]
+            :themes-label    "Forschungsschwerpunkte"
+            :contact {:aria-section "Kontakt und akademische Profile"
+                      :email        "E-Mail"
+                      :orcid        "ORCID"
+                      :scholar      "Google Scholar"
+                      :github       "GitHub"}}
+
+    :projects {:title    "Projekte"
+               :subtitle "Interdisziplinäre Zusammenarbeit an der Schnittstelle von Wissenschaft, Politik & digitalen Medien"
+               :items {"sustainability-discourses"
+                       {:title       "sustainability.discourses"
+                        :host        "Digital Society Initiative (DSI), Universität Zürich"
+                        :description "Projekt an der DSI zur Erforschung und Entwicklung von Tools, die städtische Nachhaltigkeitsdiskurse anhand digitaler Mediendaten erfassen."
+                        :link-label  "sustainability.discourses.ch"}
+                       "cde-mandates"
+                       {:title       "Projektakquise und Forschungsmandate am CDE"
+                        :host        "Centre for Development and Environment (CDE), Universität Bern"
+                        :description "Zusammenarbeiten und Forschungsmandate zu SDG-Interaktionen und deren Evaluation mit verschiedenen Partnern"
+                        :link-label  "CDE Universität Bern"}
+                       "sdsn-switzerland"
+                       {:title       "SDSN Switzerland"
+                        :host        "Sustainable Development Solutions Network"
+                        :description "Das Sustainable Development Solutions Network (SDSN) verbindet Wissenschaft, Wirtschaft, Zivilgesellschaft und öffentliche Verwaltung, um die Agenda 2030 in der Schweiz voranzubringen."
+                        :link-label  "sdsn.ch"}
+                       "gsdr-2019"
+                       {:title       "Globaler Nachhaltigkeitsbericht (GSDR 2019)"
+                        :host        "Unabhängige Wissenschaftlergruppe der Vereinten Nationen"
+                        :description "Systematische Literatursynthese und Netzwerkanalyse zu SDG-Zielkonflikten und Synergien als Grundlage für den alle vier Jahre erscheinenden UN-Bericht einer unabhängigen Wissenschaftlergruppe."
+                        :link-label  "UN GSDR 2019"}}}
+
+    :publications {:title    "Publikationen"
+                   :subtitle (fn [n] (str n " Arbeiten (2019–2026)"))
+                   :groups   {:peer-reviewed "Begutachtete Forschungsartikel"
+                              :other         "Dissertation und Politikberichte (Auswahl)"}}
+
+    :more {:title    "Mehr"
+           :subtitle "Beiträge, interaktive Tools & Ideen"
+           :posts {"transport-mobility-shiny-dashboard"
+                   {:kind    "Interaktives Dashboard · Shiny App"
+                    :summary "Ein interaktives R-Shiny-Dashboard zu Umfrageergebnissen über die öffentliche Wahrnehmung städtischer Verkehrssysteme in der Schweiz, Mobilitätsverhalten, Hindernisse der Verkehrsverlagerung sowie die Rolle von Elektrifizierung und Automatisierung."
+                    :tags       ["Verkehr & Mobilität" "R Shiny" "Umfragedaten"]
+                    :link-label "Shiny-App öffnen"}}}
+
+    :footer {:colophon "Erstellt mit ClojureScript, re-frame & Shadow CLJS"}}})
+
+(defn bundle [lang]
+  (get translations lang (:en translations)))
