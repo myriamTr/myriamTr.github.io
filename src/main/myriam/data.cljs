@@ -10,7 +10,7 @@
    :github-handle "myriamTr"
    :github-url "https://github.com/myriamTr"
    :scholar-url "https://scholar.google.com/citations?user=Mjo1Sv8AAAAJ&hl=en"
-   :summary "I’m an interdisciplinary research scientist with 9 years of experience driving sustainability-oriented research collaborations across academia, policy, international organisations, and civil society. Thriving in multilingual environments (FR/DE/EN), I combine strong analytical and digital communication skills with experience collaborating on interdisciplinary or multi-stakeholder projects, facilitating workshops, and translating complex scientific insights into policy impact."
+   :summary "I’m an interdisciplinary research scientist with 9 years of experience collaborating across academia, policy, international organisations and civil society for sustainability-oriented research. Thriving in multilingual environments (FR/DE/EN), I combine strong analytical and digital communication skills with experience collaborating on interdisciplinary or multi-stakeholder projects, facilitating workshops, and translating complex scientific insights into policy impact."
    :research-themes ["SDG Interactions & Policy Coherence"
                      "Urban Transport & Modal Shift"
                      "Sustainability Discourses & NLP"
@@ -26,7 +26,7 @@
     :start-month 12
     :end-year 2019
     :end-month 12
-    :host "United Nations Independent Group of Scientists"
+    :host "Independent Group of Scientists appointed by the Secretary-General"
     :description "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
     :url "https://sdgs.un.org/gsdr/gsdr2019"
     :link-label "UN GSDR 2019"
@@ -75,7 +75,7 @@
     :end-year 2026
     :end-month 6
     :host "Digital Society Initiative (DSI), University of Zurich"
-    :description "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
+    :description "Project led by Dr. Mario Angst at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
     :url "https://sustainability.discourses.ch/"
     :link-label "sustainability.discourses.ch"
     :image {:src "images/projects/discourses-mobility.jpg"
@@ -287,6 +287,8 @@
     :title "Public perceptions of SDG interactions in Swiss urban transport systems and the systemic role of technology"
     :venue "Inaugural dissertation of the Faculty of Science, University of Bern"
     :publisher "University of Bern"
+    :url (str "https://boris-portal.unibe.ch/entities/thesis/"
+              "bf255ad0-72ed-43aa-a18b-4ea271502d35")
     :topics ["Urban Mobility" "SDG Interactions"]}
 
    {:id "arnold2026winds"

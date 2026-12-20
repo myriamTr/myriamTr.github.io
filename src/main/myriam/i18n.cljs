@@ -17,7 +17,7 @@
           :primary-label    "Primary navigation"}
 
     :about {:headline        "PhD in Geography and Sustainable Development"
-            :summary         "I’m an interdisciplinary research scientist with 9 years of experience driving sustainability-oriented research collaborations across academia, policy, international organisations, and civil society. Thriving in multilingual environments (FR/DE/EN), I combine strong analytical and digital communication skills with experience collaborating on interdisciplinary or multi-stakeholder projects, facilitating workshops, and translating complex scientific insights into policy impact."
+            :summary         "I’m an interdisciplinary research scientist with 9 years of experience collaborating across academia, policy, international organisations and civil society for sustainability-oriented research. Thriving in multilingual environments (FR/DE/EN), I combine strong analytical and digital communication skills with experience collaborating on interdisciplinary or multi-stakeholder projects, facilitating workshops, and translating complex scientific insights into policy impact."
             :research-themes ["SDG Interactions & Policy Coherence"
                               "Urban Transport & Modal Shift"
                               "Sustainability Discourses & NLP"
@@ -49,7 +49,7 @@
                :items {"sustainability-discourses"
                        {:title          "sustainability.discourses"
                         :host           "Digital Society Initiative (DSI), University of Zurich"
-                        :description    "Project at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
+                        :description    "Project led by Dr. Mario Angst at the DSI that researched and developed tools tracking urban sustainability discourses based on digital media data."
                         :link-label     "sustainability.discourses.ch"
                         :image-captions ["Low-carbon urban transport & modal shift perceptions"
                                          "Tracking urban sustainability discourses from digital media"]}
@@ -69,7 +69,7 @@
                                          "National pathways for the 2030 Agenda in Switzerland"]}
                        "gsdr-2019"
                        {:title          "Global Sustainable Development Report (GSDR 2019)"
-                        :host           "United Nations Independent Group of Scientists"
+                        :host           "Independent Group of Scientists appointed by the Secretary-General"
                         :description    "Systematic literature synthesis and network analysis of SDG trade-offs and synergies informing the quadrennial UN Global Sustainable Development Report written by an independent group of scientists."
                         :link-label     "UN GSDR 2019"
                         :image-captions ["Systematic literature synthesis on synergies and trade-offs"
@@ -99,10 +99,10 @@
           :primary-label    "Navigation principale"}
 
     :about {:headline        "Docteure en géographie et développement durable"
-            :summary         "Chercheuse interdisciplinaire avec 9 ans d’expérience dans la conduite de collaborations de recherche axées sur la durabilité entre le monde académique, la politique, les organisations internationales et la société civile. Évoluant avec aisance en environnement multilingue (FR/DE/EN), j’associe de solides compétences analytiques et en communication numérique à une expérience de collaboration dans des projets interdisciplinaires ou multi-acteurs, d’animation d’ateliers et de traduction de résultats scientifiques complexes en impact politique."
+            :summary         "Chercheuse interdisciplinaire avec 9 ans d’expérience dans la collaboration entre le monde académique, la politique, les organisations internationales et la société civile pour la recherche axée sur la durabilité. Évoluant avec aisance en environnement multilingue (FR/DE/EN), j’associe de solides compétences analytiques et en communication numérique à une expérience de collaboration dans des projets interdisciplinaires ou multi-acteurs, d’animation d’ateliers et de traduction de résultats scientifiques complexes en impact politique."
             :research-themes ["Interactions entre ODD et cohérence politique"
                               "Mobilité urbaine et report modal"
-                              "Discours de durabilité et TALN"
+                              "Discours de durabilité et NLP"
                               "Modélisation statistique bayésienne"
                               "Interface science–politique"]
             :themes-label    "Axes de recherche"
@@ -131,7 +131,7 @@
                :items {"sustainability-discourses"
                        {:title          "sustainability.discourses"
                         :host           "Digital Society Initiative (DSI), Université de Zurich"
-                        :description    "Projet à la DSI consacré à la recherche et au développement d’outils permettant de suivre les discours urbains sur la durabilité à partir de données médiatiques numériques."
+                        :description    "Projet dirigé par le Dr Mario Angst à la DSI, consacré à la recherche et au développement d’outils permettant de suivre les discours urbains sur la durabilité à partir de données médiatiques numériques."
                         :link-label     "sustainability.discourses.ch"
                         :image-captions ["Mobilité urbaine bas-carbone et report modal"
                                          "Suivi des discours de durabilité urbaine dans les médias numériques"]}
@@ -151,7 +151,7 @@
                                          "Trajectoires nationales pour l’Agenda 2030 en Suisse"]}
                        "gsdr-2019"
                        {:title          "Rapport mondial sur le développement durable (GSDR 2019)"
-                        :host           "Groupe indépendant de scientifiques des Nations Unies"
+                        :host           "Groupe indépendant de scientifiques nommé par le Secrétaire général"
                         :description    "Synthèse systématique de la littérature et analyse de réseaux sur les arbitrages et synergies entre les ODD alimentant le rapport quadriennal de l’ONU rédigé par un groupe indépendant de scientifiques."
                         :link-label     "ONU GSDR 2019"
                         :image-captions ["Synthèse systématique sur les synergies et compromis"
@@ -181,7 +181,7 @@
           :primary-label    "Hauptnavigation"}
 
     :about {:headline        "Dr. in Geographie und nachhaltiger Entwicklung"
-            :summary         "Ich bin eine interdisziplinäre Wissenschaftlerin mit 9 Jahren Erfahrung in der Leitung nachhaltigkeitsorientierter Forschungskooperationen zwischen Wissenschaft, Politik, internationalen Organisationen und Zivilgesellschaft. In mehrsprachigen Umfeldern (FR/DE/EN) verbinde ich ausgeprägte analytische und digitale Kommunikationsfähigkeiten mit Erfahrung in der Zusammenarbeit an interdisziplinären oder Multi-Stakeholder-Projekten, der Moderation von Workshops und der Übersetzung komplexer wissenschaftlicher Erkenntnisse in politische Wirkung."
+            :summary         "Ich bin eine interdisziplinäre Wissenschaftlerin mit 9 Jahren Erfahrung in der Zusammenarbeit zwischen Wissenschaft, Politik, internationalen Organisationen und Zivilgesellschaft für nachhaltigkeitsorientierte Forschung. In mehrsprachigen Umfeldern (FR/DE/EN) verbinde ich ausgeprägte analytische und digitale Kommunikationsfähigkeiten mit Erfahrung in der Zusammenarbeit an interdisziplinären oder Multi-Stakeholder-Projekten, der Moderation von Workshops und der Übersetzung komplexer wissenschaftlicher Erkenntnisse in politische Wirkung."
             :research-themes ["SDG-Interaktionen & Politikkohärenz"
                               "Städtische Mobilität & Verkehrsverlagerung"
                               "Nachhaltigkeitsdiskurse & NLP"
@@ -213,7 +213,7 @@
                :items {"sustainability-discourses"
                        {:title          "sustainability.discourses"
                         :host           "Digital Society Initiative (DSI), Universität Zürich"
-                        :description    "Projekt an der DSI zur Erforschung und Entwicklung von Tools, die städtische Nachhaltigkeitsdiskurse anhand digitaler Mediendaten erfassen."
+                        :description    "Von Dr. Mario Angst geleitetes Projekt an der DSI zur Erforschung und Entwicklung von Tools, die städtische Nachhaltigkeitsdiskurse anhand digitaler Mediendaten erfassen."
                         :link-label     "sustainability.discourses.ch"
                         :image-captions ["Klimafreundliche städtische Mobilität & Verkehrsverlagerung"
                                          "Analyse städtischer Nachhaltigkeitsdiskurse aus digitalen Medien"]}
@@ -233,7 +233,7 @@
                                          "Nationale Pfade für die Agenda 2030 in der Schweiz"]}
                        "gsdr-2019"
                        {:title          "Globaler Nachhaltigkeitsbericht (GSDR 2019)"
-                        :host           "Unabhängige Wissenschaftlergruppe der Vereinten Nationen"
+                        :host           "Vom Generalsekretär ernannte unabhängige Wissenschaftlergruppe"
                         :description    "Systematische Literatursynthese und Netzwerkanalyse zu SDG-Zielkonflikten und Synergien als Grundlage für den alle vier Jahre erscheinenden UN-Bericht einer unabhängigen Wissenschaftlergruppe."
                         :link-label     "UN GSDR 2019"
                         :image-captions ["Systematische Literatursynthese zu Synergien und Zielkonflikten"
