@@ -141,15 +141,19 @@
         [icons/icon-external]])
      [timeline-controls projects act-id proj-t]]))
 
+(defn- stage-body [active]
+  [:div.timeline-stage-body
+   [:h3.timeline-stage-title (:title active)]
+   [:p.timeline-stage-host (:host active)]
+   [:p.timeline-stage-desc (:description active)]])
+
 (defn- project-stage [active act-idx projects proj-t]
   [:article.timeline-stage {:id (str "project-stage-" (:id active))
                             :key (:id active)}
-   [project-hero-image active]
    [stage-header active act-idx (count projects)]
-   [:div.timeline-stage-body
-    [:h3.timeline-stage-title (:title active)]
-    [:p.timeline-stage-host (:host active)]
-    [:p.timeline-stage-desc (:description active)]]
+   [:div.timeline-stage-split
+    [stage-body active]
+    [project-hero-image active]]
    [project-outputs (:resolved-outputs active) proj-t]
    [stage-footer active projects proj-t]])
 

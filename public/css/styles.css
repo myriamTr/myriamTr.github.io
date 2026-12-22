@@ -2383,28 +2383,27 @@ body::before {
 }
 
 /* ==========================================================================
-   Project Hero Image (Full-Bleed, Integrated into Card Background)
+   Project Hero Image (Side-by-Side, Integrated into Card Background)
    ========================================================================== */
 .timeline-stage {
   overflow: hidden;
 }
 
-.project-hero-figure {
-  position: relative;
-  margin: -1.7rem -2.2rem 0.25rem;
-  width: calc(100% + 4.4rem);
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  background: #fafcf8;
+.timeline-stage-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 340px);
+  align-items: center;
+  gap: 2rem;
 }
 
-.project-hero-figure::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 22%;
-  pointer-events: none;
-  background: linear-gradient(to bottom, rgba(250, 252, 248, 0) 0%, #fafcf8 100%);
+.project-hero-figure {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #fafcf8;
+  border-radius: 16px;
 }
 
 .project-hero-img {
@@ -2415,10 +2414,15 @@ body::before {
   mix-blend-mode: multiply;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 720px) {
+  .timeline-stage-split {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
   .project-hero-figure {
-    margin: -1.55rem -1.35rem 0.15rem;
-    width: calc(100% + 2.7rem);
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
   }
 }
 
